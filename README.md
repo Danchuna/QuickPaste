@@ -2,7 +2,7 @@
   <img src="Previews/icon.png" width="96" alt="快捷粘贴应用图标">
 </p>
 <h1 align="center">快捷粘贴 · QuickPaste</h1>
-<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="https://github.com/Danchuna/QuickPaste/releases/latest"><strong>下载最新版</strong></a></p>
 
 快捷粘贴的灵感来自 Windows 的剪贴板历史记录（Win + V）。在 Mac 上，按 **⌥ V** 就能在光标附近找回之前复制的内容，选中后直接粘贴。按 **⌥ W** 打开主窗口，把常用回复、地址和邮件签名存起来，随时调用。
 
@@ -13,7 +13,14 @@
 
 ## 安装与首次授权
 
-需要 **macOS 13 或更高版本**。仓库提供源码，在自己的 Mac 上编译即可使用，无需开发者证书。若还没有安装命令行工具，请先在「终端」执行 `xcode-select --install`，等安装完成后再继续。
+需要 **macOS 13 或更高版本**。前往 [GitHub Releases](https://github.com/Danchuna/QuickPaste/releases/latest)，在 **Assets** 下下载文件名以 `macOS-universal.zip` 结尾的应用包并解压。Apple 芯片和 Intel Mac 使用同一个文件。
+
+> 当前下载版使用临时签名，尚未经过 Apple 公证。若 macOS 阻止打开，请先核实文件来源并参阅 [Apple 的安全说明](https://support.apple.com/zh-cn/102445)，或按下方步骤自行编译。
+
+<details>
+<summary>可选 · 从源码编译</summary>
+
+在自己的 Mac 上编译无需开发者证书。若还没有安装命令行工具，请先在「终端」执行 `xcode-select --install`，等安装完成后再继续。
 
 ```sh
 git clone https://github.com/Danchuna/QuickPaste.git
@@ -22,7 +29,9 @@ cd QuickPaste
 open -R "dist/local/快捷粘贴.app"
 ```
 
-1. 访达会选中生成的 **快捷粘贴.app**。把它拖到「应用程序」文件夹，再双击打开。升级时请先按 **⌘ Q** 退出旧版。
+</details>
+
+1. 将 **快捷粘贴.app** 拖到「应用程序」文件夹，再双击打开。升级时请先按 **⌘ Q** 退出旧版。
 2. 启动时，快捷粘贴会检查「辅助功能」权限。看到[授权提示](Previews/permission.png)后，点「打开系统设置…」，在 **系统设置 → 隐私与安全性 → 辅助功能** 中打开「快捷粘贴」的开关。
 3. 返回应用，打开「设置」，看到绿色的[「已授权」](Previews/settings-granted.png)就可以直接粘贴了。选择「稍后」也能记录和搜索历史，选中条目后回到输入框按 **⌘ V** 即可。
 

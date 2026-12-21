@@ -2,7 +2,7 @@
   <img src="Previews/icon.png" width="96" alt="QuickPaste app icon">
 </p>
 <h1 align="center">QuickPaste · 快捷粘贴</h1>
-<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
+<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong> · <a href="https://github.com/Danchuna/QuickPaste/releases/latest"><strong>Download for Mac</strong></a></p>
 
 QuickPaste brings the idea behind Windows clipboard history (Win + V) to macOS. Press **Option + V** to find something you copied earlier and paste it at the cursor. Press **Option + W** to save replies, addresses, or email signatures for later.
 
@@ -15,6 +15,13 @@ QuickPaste brings the idea behind Windows clipboard history (Win + V) to macOS. 
 
 QuickPaste requires **macOS 13 or later**. The app interface is in Simplified Chinese. This guide includes the labels you will see on screen.
 
+Open the [latest release](https://github.com/Danchuna/QuickPaste/releases/latest). Under **Assets**, download the file ending in `macOS-universal.zip` and unzip it. The same download works on Apple silicon and Intel Macs.
+
+> The current build is ad hoc signed and has not been notarized by Apple. If macOS blocks it, verify the source and review [Apple’s guidance](https://support.apple.com/en-us/102445) or build from source below.
+
+<details>
+<summary>Optional · Build from source</summary>
+
 Build the app on your Mac from source. You don't need a developer certificate. If you haven't installed the Xcode Command Line Tools, run `xcode-select --install` in Terminal and wait for installation to finish. Then run these commands.
 
 ```sh
@@ -24,7 +31,9 @@ cd QuickPaste
 open -R "dist/local/快捷粘贴.app"
 ```
 
-1. Finder selects **快捷粘贴.app**. Move it to Applications and open it. If you're upgrading, quit the previous version with **Command + Q** first.
+</details>
+
+1. Move **快捷粘贴.app** to Applications and open it. If you're upgrading, quit the previous version with **Command + Q** first.
 2. QuickPaste checks Accessibility access at launch. When you see the [permission prompt](Previews/permission.png), click **打开系统设置…** (Open System Settings). Under **System Settings → Privacy & Security → Accessibility**, turn on **快捷粘贴**.
 3. Return to **设置** (Settings) and look for the green [已授权](Previews/settings-granted.png) (Authorized) indicator. If you choose **稍后** (Later), history and search still work. Selecting an item copies it. Press **Command + V** in the destination field to paste it.
 
